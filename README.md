@@ -1,4 +1,4 @@
-# Train Finder
+# Train's Schedule 
 
 A Flask web app for looking up an Indian train's schedule and route by train number. Train data is retrieved from the Indian Rail API.
 
@@ -19,6 +19,7 @@ python -m pip install -r requirements.txt
 
 Set your API key in the same PowerShell window. Replace the placeholder with your own key:
 
+Link To Get API = indianrailapi.com
 ```powershell
 $env:INDIAN_RAIL_API_KEY = "YOUR_API_KEY"
 ```
