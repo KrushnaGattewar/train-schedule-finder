@@ -84,3 +84,5 @@ It returns the train name, number, source, destination, and route as JSON. Inval
 ## Keep credentials private
 
 Never commit your API key or add it to source files. Set it through your local environment as shown above, and rotate it with the API provider if it is exposed.
+
+
